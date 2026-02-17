@@ -1,6 +1,6 @@
 import { useEffect, useState, useMemo } from 'react';
 import axios from 'axios';
-import { Building2, MapPin, Plus } from 'lucide-react';
+import { Building2, Plus } from 'lucide-react';
 import { DealPill } from './Pill';
 
 const API_BASE = 'https://seonebodev.sunedison.in/bo/api/lead';
@@ -43,7 +43,7 @@ export default function DealPage() {
         return <div className="flex h-screen items-center justify-center">Loading...</div>;
     }
 
-return (
+    return (
         /* The Outer Container must fill the available height */
         <div className="bg-gray-50 flex h-full w-full">
             <div className="bg-white border-gray-200 w-full flex flex-col">
@@ -88,7 +88,7 @@ return (
                                         ))}
 
                                         {personLeads.length === 0 && <EmptyState />}
-                                        
+
                                         {/* Spacer to allow some bottom padding in scroll */}
                                         <div className="h-20 w-full shrink-0" />
                                     </div>

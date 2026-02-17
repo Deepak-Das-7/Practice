@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef } from 'react';
 import { CalendarDays, ChevronRight, Clock } from 'lucide-react';
 import DealPage from './AllDeal';
 
@@ -19,7 +19,7 @@ const MasterPage: React.FC = () => {
 
     const generateDates = () => {
         const dates = [];
-        for (let i = -100; i <= 400; i++) {
+        for (let i = -50; i <= 400; i++) {
             const d = new Date();
             d.setDate(d.getDate() + i);
             dates.push(d);
